@@ -1,0 +1,7 @@
+spaceboxprojets.duckdns.org {
+  reverse_proxy web:80
+}
+
+http://103.247.8.144 {
+  redir https://spaceboxprojets.duckdns.org{uri} permanent
+}
